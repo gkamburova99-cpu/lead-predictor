@@ -47,3 +47,4 @@ document.getElementById('currency').addEventListener('change', function () {
 });
 
 calculate();
+const toBeReverted = 'reverted'
